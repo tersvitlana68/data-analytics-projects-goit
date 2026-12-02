@@ -87,4 +87,4 @@ README.md — опис проєкту, методології та основн�
 
 ![Promo Retention](promo_retention.png)
 
- Переглянути когортний аналіз у Google Sheets
+[Переглянути когортний аналіз у Google Sheets](https://docs.google.com/spreadsheets/d/1YppMqdCtwHxug82tWtIM4mdrpNziRwTBbLdCimWVmkI/edit?gid=1382129580#gid=1382129580)
