@@ -77,5 +77,14 @@ Cohort Analysis.csv — результат виконання SQL-запиту.
 README.md — опис проєкту, методології та основних результатів.
 
 ## 🔗 Інтерактивний аналіз
+## 📷 Результати когортного аналізу
+
+### Organic users
+
+![Organic Retention](organic_retention.png)
+
+### Promo users
+
+![Promo Retention](promo_retention.png)
 
  Переглянути когортний аналіз у Google Sheets
