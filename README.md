@@ -1,4 +1,4 @@
-# Python Analytics Homework
+# # Data Analytics Projects | GoIT
 
 ## 📌 About the project
 This repository contains my data analytics learning projects completed during the GoIT Data Analytics course.
