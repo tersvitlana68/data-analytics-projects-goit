@@ -5,7 +5,7 @@ This repository contains my data analytics learning projects completed during th
 
 ## 📊 Projects included
 - Project 1: SQL analysis + dataset work
-- Project 2: Python (Pandas) analysis
+- stack-overflow-developer-survey: Python (Pandas) analysis
 - A/B Test: subscription discount analysis
 
 ## 🛠 Tools used
