@@ -17,5 +17,5 @@ This repository contains my data analytics learning projects completed during th
 
 ## 📁 Structure
 project_1/ → SQL + dataset  
-project_2/ → Python analysis  
+stack-overflow-developer-survey/ → Python analysis  
 A_B_test.ipynb → A/B testing project
