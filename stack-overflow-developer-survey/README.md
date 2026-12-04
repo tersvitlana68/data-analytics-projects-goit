@@ -1,4 +1,4 @@
-# 2025 Stack Overflow Developer Survey: Data Analysis with Python
+# Аналіз результатів опитування розробників Stack Overflow 2025 за допомогою Python
 
 Аналіз результатів щорічного опитування розробників Stack Overflow за допомогою Python та бібліотеки Pandas.
 
