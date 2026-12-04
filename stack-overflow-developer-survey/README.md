@@ -33,7 +33,7 @@
 
 **Завантажити файли з даними:**
 
-- [Результати опитування (CSV)](https://drive.google.com/file/d/1o09iP2xhEpXNPc5aZ9NzIjhdabY3Hu2V/view?usp=sharing)
+- [Завантажити результати опитування (CSV, 134 МБ)](https://drive.google.com/uc?export=download&id=1o09iP2xhEpXNPc5aZ9NzIjhdabY3Hu2V)
 - [Опис структури даних (CSV)](https://drive.google.com/file/d/1bz31nhg0lqkQ1jnAKaKIqCSpT_aEJplb/view?usp=sharing)
 
 ## Виконані завдання
