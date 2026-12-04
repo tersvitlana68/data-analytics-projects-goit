@@ -43,6 +43,7 @@ Defining success criteria and alternative testing ideas.
 Original assignment and completed work (Google Sheets, Ukrainian)
 
 A/B Test Plan (Markdown)
+- [A/B Test Plan (Markdown, English)](lesson_1_ab_test_plan.md)
 
 ## Part 2. A/B Test Results Analysis
 
