@@ -33,7 +33,7 @@ To run the notebook, download both CSV files and place them in the same folder a
 
 **Download the data files:**
 
-- [Survey results (CSV)](https://drive.google.com/file/d/1o09iP2xhEpXNPc5aZ9NzIjhdabY3Hu2V/view?usp=sharing)
+- [Survey results (CSV)](https://drive.google.com/uc?export=download&id=1o09iP2xhEpXNPc5aZ9NzIjhdabY3Hu2V)
 - [Survey schema (CSV)](https://drive.google.com/file/d/1bz31nhg0lqkQ1jnAKaKIqCSpT_aEJplb/view?usp=sharing)
 
 ## Tasks Performed
