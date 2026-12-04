@@ -37,9 +37,9 @@ This suggests that organic traffic was associated with better long-term user eng
 [Open Interactive Analysis in Google Sheets](ТВОЄ_ПОСИЛАННЯ)
 
 ## Cohort Analysis Results
-
+#### Cohort Table – Number of Users (Organic Users)
 ![Organic Retention](organic_retention.png)
-
+#### Cohort Table – Number of Users (Promotional Users)
 ![Promotional Retention](promo_retention.png)
 
 ## Project Files
