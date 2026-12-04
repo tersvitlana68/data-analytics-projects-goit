@@ -32,6 +32,16 @@ The analysis showed that **organic users demonstrated higher retention than prom
 
 This suggests that organic traffic was associated with better long-term user engagement in the analyzed dataset.
 
+## Interactive Analysis
+
+[Open Interactive Analysis in Google Sheets](ТВОЄ_ПОСИЛАННЯ)
+
+## Cohort Analysis Results
+
+![Organic Retention](organic_retention.png)
+
+![Promotional Retention](promo_retention.png)
+
 ## Project Files
 
 | File | Description |
@@ -48,3 +58,4 @@ This suggests that organic traffic was associated with better long-term user eng
 Cohort analysis helped compare user retention across different traffic sources.
 
 The results showed higher retention among organic users compared with promotional users, highlighting the importance of analyzing not only user acquisition but also long-term engagement.
+
