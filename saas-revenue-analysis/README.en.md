@@ -67,7 +67,7 @@ The dashboard includes the following analytical sections:
 
 - [Tableau Dashboard](https://public.tableau.com/app/profile/svitlana.tereshchenko/viz/shared/59NRDMFYZ)
 - [Project Presentation](https://docs.google.com/presentation/d/1JBabQIyXeUFbyOHDpEORFJDta9wYXYbfY0llJzYhyOA/edit)
-- SQL query — `Терещенко Фінальний проект.sql`
+- SQL query — `revenue_metrics_analysis.sql`
 
 ## Conclusion
 

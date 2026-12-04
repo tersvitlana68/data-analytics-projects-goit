@@ -67,7 +67,7 @@
 
 - [Tableau Dashboard](https://public.tableau.com/app/profile/svitlana.tereshchenko/viz/shared/59NRDMFYZ)
 - [Project Presentation](https://docs.google.com/presentation/d/1JBabQIyXeUFbyOHDpEORFJDta9wYXYbfY0llJzYhyOA/edit)
-- SQL-запит — `Терещенко Фінальний проект.sql`
+- SQL-запит — `revenue_metrics_analysis.sql`
 
 ## Висновок
 
