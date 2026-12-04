@@ -1,21 +1,58 @@
-# # Data Analytics Projects | GoIT
+# Data Analytics Projects | GoIT
 
-## 📌 About the project
-This repository contains my data analytics learning projects completed during the GoIT Data Analytics course.
+## Про портфоліо
 
-## 📊 Projects included
-- Project 1: SQL analysis + dataset work
-- stack-overflow-developer-survey: Python (Pandas) analysis
-- A/B Test: subscription discount analysis
+Цей репозиторій містить навчальні проєкти з аналізу даних, виконані під час проходження курсу Data Analytics у GoIT.
 
-## 🛠 Tools used
-- Python (Pandas)
-- SQL
-- Jupyter Notebook
-- Excel
-- GitHub
+У проєктах я працювала з різними типами даних, виконувала їх очищення, обробку та аналіз, розраховувала аналітичні показники, перевіряла гіпотези й візуалізувала результати.
 
-## 📁 Structure
-project_1/ → SQL + dataset  
-stack-overflow-developer-survey/ → Python analysis  
-A_B_test.ipynb → A/B testing project
+## Проєкти
+
+### 1. A/B Testing — Subscription Discount
+**Аналіз впливу знижки на конверсію підписки**
+
+- Планування A/B-тесту: формулювання гіпотез, вибір метрик і розрахунок розміру вибірки.
+- Аналіз результатів експерименту та порівняння конверсії тестових груп.
+- Перевірка статистичної значущості за допомогою критерію хі-квадрат.
+- **Інструменти:** Python, Pandas, Matplotlib, SciPy, Jupyter Notebook.
+
+[Переглянути проєкт](./ab_test/)
+
+### 2. Cohort Analysis & Retention Rate
+**Когортний аналіз утримання користувачів**
+
+- Аналіз утримання користувачів залежно від способу реєстрації: органічного або за промокодом.
+- Розрахунок Retention Rate та порівняння користувацьких когорт.
+- **Інструменти:** PostgreSQL, SQL, Google Sheets.
+
+[Переглянути проєкт](./cohort-analysis-retention/)
+
+### 3. Revenue Metrics — SaaS Product Financial Analysis
+**Аналіз фінансових показників SaaS-продукту**
+
+- Підготовка даних і розрахунок показників доходу, відтоку та змін виручки.
+- Аналіз MRR, Churn, LTV, ARPPU, витрат і прибутку.
+- Створення інтерактивного дашборду для Product Manager.
+- **Інструменти:** SQL (PostgreSQL), Tableau.
+
+[Переглянути проєкт](./saas-revenue-analysis/)
+
+### 4. Stack Overflow Developer Survey 2025
+**Аналіз результатів опитування розробників**
+
+- Аналіз відповідей понад 49 тисяч учасників опитування.
+- Дослідження використання мов програмування, професійного досвіду, способів навчання та віддаленої роботи.
+- **Інструменти:** Python, Pandas, Jupyter Notebook.
+
+[Переглянути проєкт](./stack-overflow-developer-survey/)
+
+## Інструменти та технології
+
+- **SQL:** PostgreSQL
+- **Python:** Pandas, Matplotlib, SciPy
+- **BI та візуалізація:** Tableau, Google Sheets
+- **Інструменти роботи:** Jupyter Notebook, Excel, GitHub
+
+## Про репозиторій
+
+Кожен проєкт містить окремий опис із постановкою завдання, використаними інструментами, етапами аналізу та основними результатами.
