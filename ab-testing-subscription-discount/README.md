@@ -45,7 +45,6 @@
 Планування A/B-тесту (Markdown)
 
 - [Оригінальне завдання та виконана робота (Google Sheets, українською)](https://docs.google.com/spreadsheets/d/17CXOh5YOROC8RZtqn8i9p2jtOjFBK_yVNs4lK_EbOLE/edit?gid=0#gid=0)
-- [Планування A/B-тесту (Markdown)](lesson_1_ab_test_plan.md)
 
 ## Частина 2. Аналіз результатів A/B-тесту
 
